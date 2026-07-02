@@ -3,7 +3,7 @@ export default defineNuxtConfig({
   devtools: {
     enabled: false,
   },
-  modules: ["nuxt-lazy-hydrate", "@nuxt/image"],
+  modules: ["nuxt-lazy-hydrate", "@nuxt/image", "@vercel/analytics"],
   css: ['~/assets/css/main.css'],
   runtimeConfig: {
     public: {
